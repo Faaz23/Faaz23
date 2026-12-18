@@ -43,7 +43,6 @@ Technologies I have used across professional, personal and university projects.
 ![Lucide](https://img.shields.io/badge/Lucide-F56565?style=for-the-badge&logo=lucide&logoColor=white)
 ![Font Awesome](https://img.shields.io/badge/Font%20Awesome-528DD7?style=for-the-badge&logo=fontawesome&logoColor=white)
 
-*Responsive design · Routing · Component-based UI · Animations*
 
 ### Backend & API development
 
@@ -65,7 +64,6 @@ Technologies I have used across professional, personal and university projects.
 ![Firebase Auth](https://img.shields.io/badge/Firebase%20Auth-F57C00?style=for-the-badge&logo=firebase&logoColor=white)
 ![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white)
 
-*Realtime Database · SQL queries · Database migrations · Authentication and authorization*
 
 ### AI & workflow automation
 
