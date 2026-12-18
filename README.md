@@ -17,8 +17,6 @@
 
 ## 💻 Languages & technologies
 
-Technologies I have used across professional, personal and university projects.
-
 ### Programming languages
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -43,7 +41,6 @@ Technologies I have used across professional, personal and university projects.
 ![Lucide](https://img.shields.io/badge/Lucide-F56565?style=for-the-badge&logo=lucide&logoColor=white)
 ![Font Awesome](https://img.shields.io/badge/Font%20Awesome-528DD7?style=for-the-badge&logo=fontawesome&logoColor=white)
 
-
 ### Backend & API development
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
@@ -64,7 +61,6 @@ Technologies I have used across professional, personal and university projects.
 ![Firebase Auth](https://img.shields.io/badge/Firebase%20Auth-F57C00?style=for-the-badge&logo=firebase&logoColor=white)
 ![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white)
 
-
 ### AI & workflow automation
 
 ![Azure OpenAI](https://img.shields.io/badge/Azure%20OpenAI-0078D4?style=for-the-badge)
@@ -74,8 +70,6 @@ Technologies I have used across professional, personal and university projects.
 ![OCR](https://img.shields.io/badge/OCR-0D9488?style=for-the-badge)
 ![Ollama](https://img.shields.io/badge/Ollama-111827?style=for-the-badge&logo=ollama&logoColor=white)
 ![Llama 3.2](https://img.shields.io/badge/Llama%203.2-0467DF?style=for-the-badge&logo=meta&logoColor=white)
-
-*API orchestration · Document processing · Structured data extraction · Prompt design · Automated workflows*
 
 ### Cloud, DevOps & deployment
 
@@ -96,8 +90,6 @@ Technologies I have used across professional, personal and university projects.
 ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
 ![Terminal](https://img.shields.io/badge/Terminal-333333?style=for-the-badge)
 
-*Node.js test runner · API testing · Version control · Debugging*
-
 ### Additional tools & integrations
 
 ![Tkinter](https://img.shields.io/badge/Tkinter-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -105,8 +97,6 @@ Technologies I have used across professional, personal and university projects.
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
 ![Word](https://img.shields.io/badge/Word-2B579A?style=for-the-badge)
 ![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge)
-
-*Earlier web-project integrations: Aviationstack, CoinGecko, Etherscan and WotNot.*
 
 ## 🌟 Featured work
 
