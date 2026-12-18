@@ -9,11 +9,17 @@
 
 ## 🚀 About me
 
-- 💻 Software Developer working on full-stack applications and AI-powered automation in healthcare.
-- 🎓 Pursuing an M.Sc. in Computer Science at the University of Rostock.
-- 🛠️ Interested in building reliable web applications, integrating APIs and automating workflows.
-- 🌱 Exploring AI integration, cloud computing and software engineering.
-- 🤝 Open to working-student opportunities in software development and AI integration.
+- 💻 **Software Developer** working on **full-stack applications** and **AI-powered automation** in healthcare.
+- 🎓 Pursuing an **M.Sc. in Computer Science** at the **University of Rostock**.
+- 🛠️ Interested in building **reliable web applications**, **integrating APIs** and **automating workflows**.
+- 🌱 Exploring **AI integration**, **cloud computing** and **software engineering**.
+- 🤝 Open to **working-student opportunities** in **software development** and **AI integration**.
+
+## 🔗 Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faaz)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Faaz23)
+[![Projects](https://img.shields.io/badge/Projects-0D9488?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Faaz23?tab=repositories)
 
 ## 💻 Languages & technologies
 
